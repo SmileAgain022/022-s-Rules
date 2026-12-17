@@ -223,6 +223,10 @@ rules:
   - RULE-SET,LianduProxy,🌍 国外
   - RULE-SET,Global,🌍 国外
   - DOMAIN-SUFFIX,fscloud.app,🌍 国外
+  - DOMAIN-SUFFIX,liangxin.xyz,🌍 国外
+  - DOMAIN-SUFFIX,xn--9kqz23b19z.com,🌍 国外
+  - DOMAIN-SUFFIX,ilove.ga,🌍 国外
+  - DOMAIN-SUFFIX,xn--mest5a943ag8x.com,🌍 国外
   - DOMAIN-SUFFIX,portal.oneecosystem.eu,🌍 国外
   - MATCH,➡️ 国内
 rule-providers:
