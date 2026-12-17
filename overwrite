@@ -240,6 +240,7 @@ rules:
   - DOMAIN-SUFFIX,ilove.ga,🌍 国外
   - DOMAIN-SUFFIX,xn--mest5a943ag8x.com,🌍 国外
   - DOMAIN-SUFFIX,portal.oneecosystem.eu,🌍 国外
+  - DOMAIN-SUFFIX,app.miaonetwork.com,🌍 国外
   - MATCH,➡️ 国内
 rule-providers:
   GoogleVoice:
