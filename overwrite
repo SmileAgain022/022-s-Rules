@@ -86,7 +86,7 @@ proxy-groups:
   - 日本-自动
   - 新加坡-自动
   - REJECT
-- name: 📀 流媒体 🙋 Telegram
+- name: 🙋 Telegram
   type: select
   proxies:
   - 专线-自动
@@ -95,6 +95,18 @@ proxy-groups:
   - 香港-自动
   - 台湾-自动
   - 美国-自动
+  - 日本-自动
+  - 新加坡-自动
+  - REJECT
+- name: 📀 流媒体
+  type: select
+  proxies:
+  - 美国-自动
+  - DIRECT
+  - 所有-自动
+  - 专线-自动
+  - 香港-自动
+  - 台湾-自动
   - 日本-自动
   - 新加坡-自动
   - REJECT
@@ -200,11 +212,11 @@ rules:
   - RULE-SET,GoogleEarth,🔍️ Google 📘 GitHub
   - RULE-SET,GoogleFCM,🔍️ Google 📘 GitHub
   - RULE-SET,GoogleSearch,🔍️ Google 📘 GitHub
-  - RULE-SET,YouTube,📀 流媒体 🙋 Telegram
-  - RULE-SET,Disney,📀 流媒体 🙋 Telegram
-  - RULE-SET,Netflix,📀 流媒体 🙋 Telegram
-  - RULE-SET,Spotify,📀 流媒体 🙋 Telegram
-  - RULE-SET,Telegram,📀 流媒体 🙋 Telegram
+  - RULE-SET,Telegram,🙋 Telegram
+  - RULE-SET,YouTube,📀 流媒体
+  - RULE-SET,Disney,📀 流媒体
+  - RULE-SET,Netflix,📀 流媒体
+  - RULE-SET,Spotify,📀 流媒体
   - RULE-SET,Cloudflare,🎮️ 游戏 📗NVIDIA 🌐Cloudflare
   - RULE-SET,Nvidia,🎮️ 游戏 📗NVIDIA 🌐Cloudflare
   - RULE-SET,Steam,🎮️ 游戏 📗NVIDIA 🌐Cloudflare
@@ -427,6 +439,6 @@ rule-providers:
     behavior: classical
     format: text
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Global/Global.list/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Global/Global.list.list
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Global/Global.list
 
 
